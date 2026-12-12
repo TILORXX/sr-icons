@@ -1,0 +1,14 @@
+{
+  "name": "SR 智能优选图标集",
+  "description": "VPN智选助手（SR 智能优选）Loon 插件图标集合，供策略组与规则引用。图标源自 Mac 端 App 原版设计。",
+  "icons": [
+    {
+      "name": "SR智能优选",
+      "url": "https://raw.githubusercontent.com/TILORXX/sr-icons/main/sr-smart-route-256.png"
+    },
+    {
+      "name": "VPN智选助手",
+      "url": "https://raw.githubusercontent.com/TILORXX/sr-icons/main/sr-smart-route-256.png"
+    }
+  ]
+}
